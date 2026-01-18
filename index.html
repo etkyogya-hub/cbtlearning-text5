@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CBT Reality Check</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background:#000;
+      color:#fff;
+      font-family: Arial, sans-serif;
+      width:100vw;
+      height:100vh;
+      overflow:hidden;
+    }
+    .wrap {
+      width:100%;
+      height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:8vw;
+      font-size:4.5vw;
+    }
+    .slide {
+      position:absolute;
+      opacity:0;
+      animation: show 32s infinite;
+      max-width:90%;
+    }
+    .s1 { animation-delay: 0s; }
+    .s2 { animation-delay: 3s; }
+    .s3 { animation-delay: 6s; }
+    .s4 { animation-delay: 9s; }
+    .s5 { animation-delay: 13s; }
+    .s6 { animation-delay: 17s; }
+    .s7 { animation-delay: 20s; }
+    .s8 { animation-delay: 24s; }
+    .s9 { animation-delay: 27s; }
+
+    @keyframes show {
+      0% { opacity:0; transform:scale(0.9); }
+      5% { opacity:1; transform:scale(1); }
+      20% { opacity:1; }
+      25% { opacity:0; transform:scale(1.05); }
+      100% { opacity:0; }
+    }
+
+    .question {
+      font-size:4vw;
+      line-height:1.4;
+    }
+    .options {
+      margin-top:3vh;
+      font-size:3.6vw;
+      line-height:1.6;
+    }
+    .cta {
+      font-size:4vw;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="slide s1">Banyak orang merasa pintar.</div>
+
+  <div class="slide s2">Padahal cuma terbiasa dengan pola.</div>
+
+  <div class="slide s3">Coba jawab ini cepat.</div>
+
+  <div class="slide s4 question">
+    Jika semua A adalah B,<br>
+    dan semua B adalah C,<br>
+    maka semua A adalah...?
+    <div class="options">
+      A. C<br>
+      B. B<br>
+      C. Tidak bisa ditentukan<br>
+      D. Salah semua
+    </div>
+  </div>
+
+  <div class="slide s5">Kebanyakan orang jawab A.</div>
+
+  <div class="slide s6">Dan benar.</div>
+
+  <div class="slide s7">Tapi ini bukan bukti kamu paham.</div>
+
+  <div class="slide s8">
+    Kamu cuma kenal pola soal ini.
+    <br><br>
+    Begitu bentuknya diganti,
+    kamu mulai ragu.
+  </div>
+
+  <div class="slide s9 cta">
+    CBT seharusnya bukan cuma ngasih skor.
+    <br><br>
+    Tapi nunjukin
+    <b>cara pikirmu yang salah.</b>
+    <br><br>
+    CBT aslinya ada di bio.
+  </div>
+</div>
+
+</body>
+</html>
